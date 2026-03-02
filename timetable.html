@@ -1,0 +1,339 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BSCS-IV-C (Shift-I) · Timetable</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background: #eef2f7;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 2rem 1rem;
+        }
+
+        .timetable-container {
+            max-width: 1400px;
+            width: 100%;
+            background: white;
+            border-radius: 24px;
+            box-shadow: 0 25px 45px -12px rgba(0,20,50,0.25);
+            overflow: hidden;
+        }
+
+        .header {
+            background: #0a2c4b;
+            padding: 1.3rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: white;
+            flex-wrap: wrap;
+            gap: 1rem;
+            border-bottom: 4px solid #7ca9d9;
+        }
+
+            .header h2 {
+                font-weight: 600;
+                font-size: 1.9rem;
+                letter-spacing: -0.02em;
+            }
+
+            .header .date-badge {
+                background: #234a73;
+                padding: 0.5rem 1.2rem;
+                border-radius: 40px;
+                font-size: 0.9rem;
+                font-weight: 500;
+                border: 1px solid #608bc0;
+            }
+
+        .table-wrapper {
+            padding: 1.5rem 1.8rem 1.8rem 1.8rem;
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 1150px;
+            font-size: 0.88rem;
+            box-shadow: inset 0 1px 3px #0000000d;
+        }
+
+        th {
+            background: #e5eff9;
+            color: #103457;
+            font-weight: 600;
+            font-size: 0.85rem;
+            padding: 0.9rem 0.4rem;
+            border: 1px solid #c7d9ec;
+            text-align: center;
+            white-space: nowrap;
+        }
+
+        td {
+            border: 1px solid #d3e2f2;
+            padding: 0.7rem 0.5rem;
+            vertical-align: top;
+            background-color: white;
+        }
+
+            td:first-child {
+                background: #e5eff9;
+                font-weight: 600;
+                color: #0b2f51;
+                text-align: center;
+                width: 55px;
+            }
+
+        .course-title {
+            font-weight: 700;
+            color: #0a2f4d;
+            font-size: 0.9rem;
+            line-height: 1.3;
+        }
+
+        .instructor {
+            font-size: 0.78rem;
+            color: #2d4b70;
+            margin-top: 0.1rem;
+            font-weight: 500;
+        }
+
+        .room, .lab-room {
+            display: inline-block;
+            background: #e9f0fa;
+            border-radius: 30px;
+            padding: 0.2rem 0.8rem;
+            font-size: 0.72rem;
+            font-weight: 500;
+            color: #0e3a62;
+            margin-top: 0.3rem;
+            border: 1px solid #bbd3f0;
+            white-space: nowrap;
+        }
+
+        .lab-room {
+            background: #feedcf;
+            border-color: #dba959;
+            color: #6a3d0c;
+        }
+
+        .empty {
+            color: #9bb1c7;
+            font-style: italic;
+            text-align: center;
+            font-size: 0.8rem;
+        }
+
+        .footer {
+            border-top: 1px solid #c9ddf1;
+            background: #f8fbfe;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.85rem;
+            color: #2c5279;
+        }
+
+            .footer .generated {
+                background: #e1ecf9;
+                padding: 0.2rem 1.2rem;
+                border-radius: 40px;
+                font-weight: 500;
+            }
+
+            .footer .aSc {
+                color: #53779e;
+                letter-spacing: 0.3px;
+            }
+
+        .lab-indicator {
+            font-size: 0.72rem;
+            font-weight: 600;
+            color: #b05b17;
+            background: #fae3c2;
+            padding: 0.1rem 0.6rem;
+            border-radius: 20px;
+            display: inline-block;
+            margin-left: 0.3rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="timetable-container">
+        <div class="header">
+            <h2>BSCS-IV-C (Shift-I)</h2>
+            <div class="date-badge">🗓️ generated: 1/28/2026</div>
+        </div>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Day</th>
+                        <th>08:00-09:00</th>
+                        <th>09:00-10:00</th>
+                        <th>10:00-11:00</th>
+                        <th>11:00-12:00</th>
+                        <th>12:00-13:00</th>
+                        <th>13:00-14:00</th>
+                        <th>14:00-15:00</th>
+                        <th>15:00-16:00</th>
+                        <th>16:00-17:00</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Mo</td>
+                        <td>
+                            <div class="instructor">Mr Hafiz Obiadullah Khan</div>
+                            <div class="course-title">Visual Programming</div>
+                        </td>
+                        <td>
+                            <div class="instructor">Ms Saman Noor-VFM</div>
+                            <div class="course-title">Civics and Community Engagement</div>
+                        </td>
+                        <td>
+                            <div class="instructor">Dr Maryum Nisar</div>
+                            <div class="course-title">Software Engineering</div>
+                        </td>
+                        <td>
+                            <div class="instructor">CS-Ms Romana Maroof</div>
+                            <div class="course-title">Computer Organization and Assembly Language</div>
+                        </td>
+                        <td class="empty">—</td>
+                        <td class="empty">—</td>
+                        <td class="empty">—</td>
+                        <td class="empty">—</td>
+                    </tr>
+                    <tr>
+                        <td>Tu</td>
+                        <td>
+                            <div class="instructor">Ms Saman Noor</div>
+                            <div class="course-title">Civics and Community Engagement</div>
+                        </td>
+                        <td class="empty">—</td>
+                        <td>
+                            <div class="instructor">Mr Muhammad Bilal</div>
+                            <div class="course-title">Computer Networks</div>
+                        </td>
+                        <td>
+                            <div class="instructor">Mr Hafiz Obiadullah Khan</div>
+                            <div class="course-title">Visual Programming</div>
+                        </td>
+                        <td class="empty">—</td>
+                        <td class="empty">—</td>
+                        <td>
+                            <div class="instructor">Mr Hafiz Obaidullah Khan</div>
+                            <div class="course-title">Visual Programming Lab</div>
+                        </td>
+                        <td>
+                            <div class="instructor">Mr Hafiz Obaidullah Khan</div>
+                            <div class="course-title">Visual Programming Lab</div>
+                        </td>
+                        <td>
+                            <div class="instructor">Mr Hafiz Obaidullah Khan</div>
+                            <div class="course-title">Visual Programming Lab</div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>We</td>
+                        <td class="empty">—</td>
+                        <td>
+                            <div class="instructor">Maths-Ms Sumaira Nadeem-VFM</div>
+                            <div class="course-title">Multivariable Calculus</div>
+                        </td>
+                        <td>
+                            <div class="instructor">CS-Dr Maryum Nisar</div>
+                            <div class="course-title">Software Engineering</div>
+                        </td>
+                        <td class="empty">—</td>
+                        <td class="empty">—</td>
+                        <td class="empty">—</td>
+                        <td>
+                            <div class="instructor">CS-Mr Muhammad Bilal</div>
+                            <div class="course-title">Computer Networks Lab</div>
+                        </td>
+                        <td>
+                            <div class="instructor">CS-Mr Muhammad Bilal</div>
+                            <div class="course-title">Computer Networks Lab</div>
+                        </td>
+                        <td>
+                            <div class="instructor">CS-Mr Muhammad Bilal</div>
+                            <div class="course-title">Computer Networks Lab</div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Th</td>
+                        <td class="empty">—</td>
+                        <td>
+                            <div class="instructor">CS-Ms Sumaira Nadeem</div>
+                            <div class="course-title">Multivariable Calculus</div>
+                        </td>
+                        <td>
+                            <div class="instructor">CS-Mr Muhammad Bilal</div>
+                            <div class="course-title">Advisory Class</div>
+                        </td>
+                        <td>
+                            <div class="instructor">CS-Mrs Romana Maroof</div>
+                            <div class="course-title">Computer Organization and Assembly Language</div>
+                        </td>
+                        <td>
+                            <div class="instructor">CS-Dr Maryum Nisar</div>
+                            <div class="course-title">Software Engineering</div>
+                        </td>
+                        <td class="empty">—</td>
+                        <td>
+                            <div class="instructor">CS-Mrs Romana Maroof</div>
+                            <div class="course-title">Computer Organizational and Assembly Language Lab</div>
+                        </td>
+                        <td>
+                            <div class="instructor">CS-Mrs Romana Maroof</div>
+                            <div class="course-title">Computer Organizational and Assembly Language Lab</div>
+                        </td>
+                        <td>
+                            <div class="instructor">CS-Mrs Romana Maroof</div>
+                            <div class="course-title">Computer Organizational and Assembly Language Lab</div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Fr</td>
+                        <td class="empty">—</td>
+                        <td class="empty">—</td>
+                        <td>
+                            <div class="instructor">Maths-Ms Sumaira Nadeem</div>
+                            <div class="course-title">Multivariable Calculus</div>
+                        </td>
+                        <td class="empty">—</td>
+                        <td>
+                            <div class="instructor">CS-Mr Muhammad Bilal</div>
+                            <div class="course-title">Computer Networks</div>
+                        </td>
+                        <td class="empty">—</td>
+                        <td class="empty">—</td>
+                        <td class="empty">—</td>
+                        <td class="empty">—</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="footer">
+            <div class="generated">Timetable generated: 1/28/2026</div>
+            <div class="aSc">aSc Timetables · BSCS-IV-C Shift-I</div>
+        </div>
+    </div>
+</body>
+</html>

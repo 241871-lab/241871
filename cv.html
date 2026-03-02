@@ -1,0 +1,401 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Syed Khayyam Shah · CV</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #eaeef3;
+            font-family: 'Segoe UI', Roboto, system-ui, -apple-system, 'Helvetica Neue', sans-serif;
+            line-height: 1.5;
+            color: #1e2b37;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 2rem 1rem;
+        }
+
+        .cv-card {
+            max-width: 1000px;
+            width: 100%;
+            background-color: #ffffff;
+            border-radius: 16px;
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08), 0 4px 10px rgba(0, 0, 0, 0.02);
+            overflow: hidden;
+        }
+
+        .cv-grid {
+            display: grid;
+            grid-template-columns: 32% 68%;
+        }
+
+        .sidebar {
+            background-color: #f4f8fc;
+            padding: 2rem 1.8rem;
+            border-right: 1px solid #dbe4eb;
+        }
+
+        .profile-header {
+            text-align: left;
+            margin-bottom: 2rem;
+        }
+
+        .name {
+            font-size: 2rem;
+            font-weight: 500;
+            letter-spacing: -0.5px;
+            line-height: 1.2;
+            color: #0d2c40;
+            margin-bottom: 0.25rem;
+        }
+
+        .title {
+            font-size: 1rem;
+            font-weight: 400;
+            color: #3f5b72;
+            border-bottom: 2px solid #a6c0d9;
+            padding-bottom: 0.75rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .info-section {
+            margin-bottom: 2.2rem;
+        }
+
+        .section-heading {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: 600;
+            color: #3b5e7e;
+            margin-bottom: 1rem;
+            border-bottom: 1px solid #cbdae7;
+            padding-bottom: 0.4rem;
+        }
+
+        .contact-item {
+            margin-bottom: 0.75rem;
+            font-size: 0.95rem;
+            color: #1f3a4f;
+        }
+
+            .contact-item strong {
+                font-weight: 600;
+                color: #0d2c40;
+                display: inline-block;
+                min-width: 70px;
+                font-size: 0.9rem;
+            }
+
+            .contact-item span {
+                color: #2c4a66;
+            }
+
+        .edu-entry {
+            margin-bottom: 1.4rem;
+        }
+
+        .edu-degree {
+            font-weight: 600;
+            font-size: 1rem;
+            color: #17334b;
+        }
+
+        .edu-school {
+            font-size: 0.9rem;
+            color: #2e4b66;
+            margin: 0.1rem 0 0.25rem;
+        }
+
+        .edu-date {
+            font-size: 0.8rem;
+            color: #657f99;
+        }
+
+        .skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem 0.6rem;
+            margin-top: 0.5rem;
+        }
+
+        .skill-tag {
+            background-color: #ffffff;
+            border: 1px solid #b8ccde;
+            color: #1d3f5c;
+            padding: 0.3rem 1rem;
+            font-size: 0.85rem;
+            border-radius: 30px;
+            letter-spacing: 0.2px;
+        }
+
+            .skill-tag:hover {
+                background-color: #e1ecf5;
+                border-color: #7fa0c2;
+            }
+
+        .lang-item {
+            font-size: 0.95rem;
+            margin-bottom: 0.5rem;
+            color: #1f3a4f;
+        }
+
+        .lang-name {
+            font-weight: 500;
+            min-width: 85px;
+            display: inline-block;
+        }
+
+        .lang-level {
+            color: #3b5e7e;
+            font-style: italic;
+        }
+
+        .main-content {
+            background-color: #ffffff;
+            padding: 2rem 2.2rem;
+        }
+
+        .main-section {
+            margin-bottom: 2.5rem;
+        }
+
+        .main-heading {
+            font-size: 1rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1.2px;
+            color: #2a4d6e;
+            border-bottom: 2px solid #d0dfee;
+            padding-bottom: 0.4rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .profile-text {
+            font-size: 0.98rem;
+            color: #23415c;
+            margin-bottom: 1.8rem;
+            line-height: 1.6;
+        }
+
+        .exp-item {
+            margin-bottom: 2rem;
+        }
+
+        .exp-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 0.4rem;
+        }
+
+        .exp-role {
+            font-weight: 600;
+            font-size: 1.1rem;
+            color: #0b2f47;
+        }
+
+        .exp-company {
+            font-weight: 500;
+            color: #2d5676;
+        }
+
+        .exp-date {
+            font-size: 0.85rem;
+            color: #6183a2;
+            background-color: #f0f5fb;
+            padding: 0.2rem 0.8rem;
+            border-radius: 30px;
+        }
+
+        .exp-desc {
+            margin-top: 0.6rem;
+            padding-left: 0.2rem;
+        }
+
+            .exp-desc li {
+                font-size: 0.95rem;
+                color: #1f3f59;
+                margin-bottom: 0.45rem;
+                list-style-type: none;
+                position: relative;
+                padding-left: 1.3rem;
+            }
+
+                .exp-desc li::before {
+                    content: "▹";
+                    position: absolute;
+                    left: 0;
+                    color: #567e9f;
+                    font-size: 1rem;
+                    line-height: 1.2;
+                }
+
+        hr {
+            border: none;
+            border-top: 1px solid #d1deea;
+            margin: 1.2rem 0 1.5rem;
+        }
+
+        @media (max-width: 700px) {
+            .cv-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .sidebar {
+                border-right: none;
+                border-bottom: 1px solid #dbe4eb;
+            }
+
+            body {
+                padding: 1rem 0.5rem;
+            }
+        }
+
+        @media print {
+            body {
+                background-color: white;
+                padding: 0.2in;
+            }
+
+            .cv-card {
+                box-shadow: none;
+                border-radius: 0;
+            }
+
+            .sidebar {
+                background-color: #f7f7f7;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="cv-card">
+        <div class="cv-grid">
+            <div class="sidebar">
+                <div class="profile-header">
+                    <div class="name">Syed Khayyam Shah</div>
+                    <div class="title">Computer Science Student</div>
+                </div>
+
+                <div class="info-section">
+                    <div class="section-heading">Contact</div>
+                    <div class="contact-item"><strong>Email</strong> <span>241871@students.au.edu.pk</span></div>
+                    <div class="contact-item"><strong>Phone</strong> <span>03028880571</span></div>
+                    <div class="contact-item"><strong>Location</strong> <span>Islamabad, Pakistan</span></div>
+                    <div class="contact-item"><strong>LinkedIn</strong> <span>—</span></div>
+                </div>
+
+                <div class="info-section">
+                    <div class="section-heading">Education</div>
+                    <div class="edu-entry">
+                        <div class="edu-degree">Undergraduate BS Computer Science</div>
+                        <div class="edu-school">Air University, Islamabad</div>
+                        <div class="edu-date">2024 – ongoing</div>
+                    </div>
+                </div>
+
+                <div class="info-section">
+                    <div class="section-heading">Core skills</div>
+                    <div class="skills-list">
+                        <span class="skill-tag">Java</span>
+                        <span class="skill-tag">Dart</span>
+                        <span class="skill-tag">C++</span>
+                        <span class="skill-tag">DBMS</span>
+                        <span class="skill-tag">SQL</span>
+                        <span class="skill-tag">C#</span>
+                    </div>
+                </div>
+
+                <div class="info-section">
+                    <div class="section-heading">Languages</div>
+                    <div class="lang-item"><span class="lang-name">English</span> <span class="lang-level">fluent</span></div>
+                </div>
+
+                <div class="info-section">
+                    <div class="section-heading">Hobbies</div>
+                    <div class="skills-list">
+                        <span class="skill-tag">learning about machines</span>
+                        <span class="skill-tag">coding</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="main-content">
+                <div class="profile-text">
+                    I am an enthusiastic and curious computer science student, constantly learning and enhancing my skills.
+                    Coding intrigues me, especially the logic behind how things work. I am deeply interested in machine learning
+                    and eager to explore how data can teach machines to make intelligent decisions. Every project and course
+                    fuels my passion for building and understanding technology.
+                </div>
+
+                <div class="main-section">
+                    <div class="main-heading">Academic projects</div>
+
+                    <div class="exp-item">
+                        <div class="exp-header">
+                            <span class="exp-role">ICT project</span>
+                        </div>
+                        <ul class="exp-desc">
+                            <li>Developed a basic website using HTML, CSS and JavaScript as part of the ICT fundamentals course.</li>
+                        </ul>
+                    </div>
+
+                    <div class="exp-item">
+                        <div class="exp-header">
+                            <span class="exp-role">PF project</span>
+                        </div>
+                        <ul class="exp-desc">
+                            <li>Created a console-based number guessing game in C++ to practice programming fundamentals.</li>
+                        </ul>
+                    </div>
+
+                    <div class="exp-item">
+                        <div class="exp-header">
+                            <span class="exp-role">OOP project</span>
+                        </div>
+                        <ul class="exp-desc">
+                            <li>Designed a library management system in C++ demonstrating inheritance, polymorphism, and file handling.</li>
+                        </ul>
+                    </div>
+
+                    <div class="exp-item">
+                        <div class="exp-header">
+                            <span class="exp-role">Mobile computing project</span>
+                        </div>
+                        <ul class="exp-desc">
+                            <li>Built a simple to-do list mobile application using Flutter and Dart.</li>
+                        </ul>
+                    </div>
+
+                    <div class="exp-item">
+                        <div class="exp-header">
+                            <span class="exp-role">DBMS project</span>
+                        </div>
+                        <ul class="exp-desc">
+                            <li>Designed a normalized database for a small retail store and implemented queries using SQL.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <hr>
+                <div style="font-size: 0.75rem; color: #7b98b3; text-align: right; letter-spacing: 0.3px;">
+                    student cv · updated march 2025
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
